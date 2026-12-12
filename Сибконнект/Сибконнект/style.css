@@ -1,0 +1,396 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: sans-serif;
+    color: #1a1a1a;
+    line-height: 1.5;
+    background: #f9f9f9;
+}
+h1, h2, h3 {
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+h2 {
+    font-size: 28px;
+    text-align: center;
+    margin: 40px 0 25px;
+}
+p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+.piter_parker-btn, .globus {
+    border: none;
+    border-radius: 6px;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 100%;
+}
+.piter_parker-btn {
+    background: #1a56db;
+    color: #fff;
+}
+.piter_parker-btn:hover {
+    background: #1545b0;
+}
+.globus {
+    background: #fff;
+    color: #000;
+}
+.globus:hover {
+    background: #f0f0f0;
+}
+.karl, .this_is_fine, .piter_parker-row {
+    display: flex;
+    align-items: center;
+}
+.karl {
+    justify-content: space-between;
+    padding: 15px 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+    background: #fff;
+    gap: 20px;
+}
+.vzhuh img {
+    max-height: 35px;
+}
+.shlakoblokun, .kisa-radio {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.shlakoblokun span {
+    color: #333;
+    font-size: 13px;
+    font-weight: 600;
+}
+.sosiski {
+    background: #1a56db;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 14px;
+}
+.pelmeni {
+    background: #1a56db;
+    padding: 40px 0;
+}
+.this_is_fine {
+    gap: 30px;
+    justify-content: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.dratuti {
+    flex: 0 0 320px;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 12px;
+    padding: 10px;
+}
+.piter_parker {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    background: #e6fcf5;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+.piter_parker img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.zhdun {
+    color: #fff;
+    font-weight: 700;
+    font-size: 16px;
+    text-align: center;
+    padding: 15px;
+    background: #1a56db;
+    display: flex;
+    justify-content: center;
+    border-radius: 8px;
+}
+.karl-right {
+    flex: 1;
+    background: #fff;
+    border-radius: 12px;
+    padding: 40px 50px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 600px;
+}
+.karl-right h2 {
+    font-size: 22px;
+    margin-bottom: 30px;
+    color: #000;
+}
+.vzhuh-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 450px;
+    margin: 0 auto;
+    width: 100%;
+}
+.vzhuh-form input[type="text"], .vzhuh-form input[type="tel"], .dratuti-requestform input {
+    padding: 14px;
+    border: 1px solid #1a56db;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    text-align: center;
+}
+.shlakoblokun-radio, .this_is_fine-check {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+.sosiski-question {
+    font-size: 14px;
+    color: #333;
+}
+.kisa-radio label, .this_is_fine-check {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+    cursor: pointer;
+}
+.this_is_fine-check {
+    flex-direction: row;
+    justify-content: center;
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 10px;
+}
+.karl-tariffs, .zhdun-features, .karl-work, .this_is_fine-requestbox {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.shlakoblokun-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+.sosiski-card {
+    background: #1a56db;
+    color: #fff;
+    border-radius: 12px;
+    padding: 25px 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.sosiski-card h3 {
+    font-size: 20px;
+}
+.sosiski-card p {
+    font-size: 12px;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+.kotletki-price {
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+.cheburek-tv {
+    background: #0fcf9c;
+    color: #000;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.cheburek-tv h3 {
+    font-size: 22px;
+}
+.cheburek-tv p {
+    font-size: 13px;
+    font-weight: 600;
+    max-width: 800px;
+    margin: 0 auto 15px;
+}
+.cheburek-tv .globus {
+    max-width: 200px;
+    margin: 0 auto;
+}
+.zhdun-features .shlakoblokun-grid {
+    grid-template-columns: repeat(3, 1fr);
+    margin-bottom: 40px;
+}
+.zhdun-features .sosiski-card {
+    padding: 25px;
+}
+.zhdun-features .sosiski-card h3 {
+    font-size: 18px;
+}
+.kotletki-compare {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.this_is_fine-comparebox {
+    border: 2px solid #1a56db;
+    border-radius: 12px;
+    padding: 40px 30px;
+    max-width: 750px;
+    margin: 0 auto;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.piter_parker-row {
+    gap: 15px;
+}
+.zhdun-label {
+    font-weight: 800;
+    font-size: 14px;
+    width: 130px;
+    text-align: right;
+    flex-shrink: 0;
+}
+.karl-bar {
+    flex: 1;
+    background: #e0e0e0;
+    border-radius: 10px;
+    height: 24px;
+    overflow: hidden;
+}
+.vzhuh-fill {
+    height: 100%;
+    border-radius: 10px;
+    background: #0fcf9c;
+}
+.vzhuh-fill.low {
+    width: 10%;
+}
+.vzhuh-fill.high {
+    width: 80%;
+}
+.shlakoblokun-tag {
+    font-size: 14px;
+    font-weight: 800;
+    color: #000;
+    line-height: 1.1;
+    width: 100px;
+    flex-shrink: 0;
+}
+.empty-tag {
+    visibility: hidden;
+}
+.shlakoblokun-workrow {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+    height: 220px;
+}
+.sosiski-workimg {
+    width: 40%;
+    border-radius: 8px;
+    object-fit: cover;
+}
+.piter_parker-worktext {
+    flex: 1;
+    background: #1a56db;
+    color: #fff;
+    border-radius: 8px;
+    padding: 20px 30px;
+    display: flex;
+    align-items: center;
+}
+.piter_parker-worktext p {
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 0;
+}
+.pelmeni-request {
+    background: #1a56db;
+    padding: 40px 0 60px 0;
+    margin-bottom: 20px;
+}
+.pelmeni-request .vzhuh-title {
+    color: #fff;
+}
+.zhdun-requestcard {
+    background: #fff;
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 450px;
+    margin: 0 auto;
+    text-align: center;
+}
+.zhdun-requestcard h3 {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+.dratuti-requestform, .piter_parker-requestradio {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.dratuti-requestform input {
+    padding: 12px;
+}
+.piter_parker-requestradio {
+    gap: 10px;
+    font-size: 13px;
+    margin: 10px 0;
+}
+.sosiski-footer {
+    background: #1a56db;
+    color: #fff;
+    padding: 20px 0;
+}
+.kotletki-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.kotletki-footer p {
+    font-size: 12px;
+    margin: 0;
+}
+@media (max-width: 900px) {
+    .karl, .shlakoblokun, .this_is_fine, .shlakoblokun-workrow, .kotletki-footer { 
+        flex-direction: column; 
+        gap: 10px; 
+    }
+    .this_is_fine { padding: 0 20px; }
+    .dratuti { display: none; } 
+    .karl-right { padding: 20px; max-width: 100%; }
+    .shlakoblokun-grid, .zhdun-features .shlakoblokun-grid { grid-template-columns: 1fr; } 
+    .shlakoblokun-workrow { height: auto; gap: 0; margin-bottom: 30px; }
+    .sosiski-workimg { width: 100%; height: 200px; border-radius: 8px 8px 0 0; }
+    .piter_parker-worktext { border-radius: 0 0 8px 8px; padding: 20px; }
+    .kotletki-footer { text-align: center; }
+    .this_is_fine-comparebox { padding: 20px; }
+    .piter_parker-row { flex-wrap: wrap; justify-content: center; }
+    .zhdun-label, .karl-bar { width: 100%; text-align: center; }
+    .shlakoblokun-tag { margin: 5px 0 0 0; text-align: center; width: 100%; }
+    .empty-tag { display: none; }
+}
